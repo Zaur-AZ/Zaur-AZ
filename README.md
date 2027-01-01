@@ -17,8 +17,13 @@ The random forest cut the average absolute error by about half. I used a random 
 
 ## Other work
 
-- **SQL** · Comparing consecutive orders with window functions and analyzing customer activity.
-- **Python** · Exploring how missing values and outliers affect comparisons of New York City rental prices.
-- **Machine learning** · Evaluating regression models and exploring feature selection and dimensionality reduction.
+- **[SQL | Customer Order Analysis](https://github.com/Zaur-AZ/data-analytics-portfolio/blob/main/customer_orders.sql)**  
+  Customer behavior analysis using joins, aggregations and window functions.
+
+- **[Python | NYC Airbnb Data Analysis](https://github.com/Zaur-AZ/data-analytics-portfolio/blob/main/nyc_airbnb.ipynb)**  
+  Exploratory data analysis, missing values, outlier detection and price comparison.
+
+- **[Machine Learning | Principal Component Analysis](https://github.com/Zaur-AZ/data-analytics-portfolio/blob/main/pca_digits.ipynb)**  
+  Dimensionality reduction and image reconstruction using PCA and Scikit-learn.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/zaur-musaev-753a0b135/)
