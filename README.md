@@ -13,6 +13,8 @@ In a single-well study, I compared seven regression models for estimating rate o
 | Linear regression | 3.08 m/h | 0.62 |
 | **Random forest** | **1.50 m/h** | **0.87** |
 
+**[View Full Drilling ROP Prediction Project →](https://github.com/Zaur-AZ/drilling-rop-prediction)**
+
 The random forest cut the average absolute error by about half. I used a random 70/30 split from one well, so the results describe performance on held-out measurements from that well. Testing on later drilling intervals and other wells would show how well the model generalizes.
 
 ## Other work
